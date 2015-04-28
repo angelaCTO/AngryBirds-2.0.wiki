@@ -1,5 +1,7 @@
 # Serial Folder
 
+*Pending Verification*
+
 This folder contains files that sets up the BBB serial(possibly wrong). Possibly not in use anymore.
 
 - Arduino_Serial.ino
