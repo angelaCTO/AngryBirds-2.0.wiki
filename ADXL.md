@@ -25,3 +25,11 @@ The ADXL345.h file contains function headers and preprocessor directives for the
 ### BBB_I2C.cpp
 
 The BBB_I2C.cpp file contains all the defined functions for the BBB_I2C class. All the getter,setter and constructor methods are in this class. Depends on BBB_I2C.h 
+
+### BBB_I2C.h
+
+The BBB_I2C.h file contains function headers and preprocessor directives for the BBB_I2C class.
+
+### TestADXL345.cpp
+
+Test file to test that the ADXL345 class works and gets data
