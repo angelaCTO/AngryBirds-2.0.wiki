@@ -12,3 +12,16 @@ It is an open source library.
 - Makefile
 - TestADXL345.cpp
 
+### ADXL345.cpp
+
+The ADXL345.cpp file contains all the defined functions for the ADXL345 class. All the getter,setter and constructor methods are in this class. Depends on ADXL345.h
+
+
+### ADXL345.h
+
+The ADXL345.h file contains function headers and preprocessor directives for the ADXL345 class. This file depends on BBB_I2C.h for the BBBI2C object.
+
+
+### BBB_I2C.cpp
+
+The BBB_I2C.cpp file contains all the defined functions for the BBB_I2C class. All the getter,setter and constructor methods are in this class. Depends on BBB_I2C.h 
